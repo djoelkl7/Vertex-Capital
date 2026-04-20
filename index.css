@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-blue: #1B365D;
+  --color-primary-dark: #0A0A0A;
+  --color-primary-gray: #1A1A1A;
+  --color-primary-navy: #0F172A;
+  --color-accent-silver: #CBD5E1;
+  --color-light-bg: #FFFFFF;
+  --color-light-bg-secondary: #F9FAFB;
+  --color-light-text: #111827;
+  --color-light-text-secondary: #4B5563;
+}
+
+body {
+  @apply bg-primary-dark text-white;
+}
+
+.dashboard-card {
+  @apply bg-primary-gray border border-gray-800 transition-all duration-200;
+}
+
+.dashboard-card:hover {
+  @apply border-primary-blue;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-primary-blue;
+}
